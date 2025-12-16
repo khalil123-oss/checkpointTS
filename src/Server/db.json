@@ -1,0 +1,20 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "nom": "khalil",
+      "prenom": "nemsia",
+      "salaire": 3500,
+      "title": "Directeur",
+      "status": "timeOut"
+    },
+    {
+      "id": "2",
+      "nom": "mohamed",
+      "prenom": "ali",
+      "salaire": 2000,
+      "title": "Guichetier",
+      "status": "active"
+    }
+  ]
+}

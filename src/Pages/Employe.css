@@ -1,0 +1,72 @@
+/* Style général de la page */
+body {
+    background-color: #f5faff;
+    /* blanc légèrement bleuté */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Conteneur principal */
+.flex.flex-col {
+    background-color: #ffffff;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 120, 200, 0.15);
+}
+
+/* Bouton "create new employee" */
+a[href="/add"] {
+    background-color: #4aa3df;
+    /* bleu ciel */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+a[href="/add"]:hover {
+    background-color: #2e86c1;
+    transform: scale(1.03);
+}
+
+/* Message d'erreur */
+.text-red-800 {
+    color: #b00020;
+}
+
+.bg-red-200 {
+    background-color: #fdecea;
+}
+
+/* Cartes employés (si EmployeCard utilise une div simple) */
+.employee-card,
+div[class*="card"] {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #cfe6f5;
+    border-left: 6px solid #4aa3df;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 120, 200, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.employee-card:hover,
+div[class*="card"]:hover {
+    transform: translateY(-4px);
+}
+
+/* Titres */
+h1,
+h2,
+h3 {
+    color: #1f4e79;
+}
+
+/* Texte normal */
+p,
+span {
+    color: #333;
+}
