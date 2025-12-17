@@ -12,8 +12,40 @@
       "id": "2",
       "nom": "mohamed",
       "prenom": "ali",
-      "salaire": 2000,
+      "salaire": 1250,
       "title": "Guichetier",
+      "status": "active"
+    },
+    {
+      "id": "61f0",
+      "nom": "mabrouka",
+      "prenom": "bouzidi",
+      "salaire": 200,
+      "title": "femme_de_menage",
+      "status": "active"
+    },
+    {
+      "id": "1039",
+      "nom": "rayen",
+      "prenom": "mabrouk",
+      "salaire": 1250,
+      "title": "Guichetier",
+      "status": "active"
+    },
+    {
+      "id": "6ead",
+      "nom": "brahim",
+      "prenom": "khmiri",
+      "salaire": 1250,
+      "title": "Guichetier",
+      "status": "active"
+    },
+    {
+      "id": "1d7c",
+      "nom": "souad",
+      "prenom": "rhimi",
+      "salaire": 550,
+      "title": "femme_de_menage",
       "status": "active"
     }
   ]

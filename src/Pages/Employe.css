@@ -31,6 +31,41 @@ a[href="/add"]:hover {
     transform: scale(1.03);
 }
 
+/* Bouton "delete employee" - rouge harmonisé avec le design */
+a[href="/delete"] {
+    background-color: #e04d4a; /* rouge chaleureux, compatible avec le bleu existant */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 6px rgba(224, 77, 74, 0.18);
+}
+
+a[href="/delete"]:hover {
+    background-color: #c93a36;
+    transform: scale(1.03);
+}
+
+/* Lien retour - design cohérent */
+.back-link {
+    background-color: #6c757d; /* gris neutre */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 6px rgba(108, 117, 125, 0.18);
+    display: inline-block;
+}
+
+.back-link:hover {
+    background-color: #5a6268;
+    transform: scale(1.03);
+}
+
 /* Message d'erreur */
 .text-red-800 {
     color: #b00020;
